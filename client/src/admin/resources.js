@@ -56,7 +56,7 @@ export const RESOURCES = {
              F('filename', 'PDF / link', 'file')],
   },
   slides: {
-    label: 'Homepage Slider', group: 'content', icon: 'fa-panorama', roles: ['admin'],
+    label: 'Homepage Slider', group: 'content', icon: 'fa-panorama', roles: ['admin', 'director'],
     columns: ['title', 'order', 'isActive'],
     fields: [F('image', 'Slide image', 'image', { required: true }), F('badge', 'Badge'), F('title', 'Heading'),
              F('subtext', 'Sub-text'), F('order', 'Order', 'number'), F('isActive', 'Active', 'checkbox', { default: true })],
@@ -89,7 +89,7 @@ export const RESOURCES = {
              F('directorDesignation', 'Designation'), F('directorPhoto', 'Photo', 'image'), F('aboutText', 'About', 'html')],
   },
   'nav-menu': {
-    label: 'Header Menu', group: 'system', icon: 'fa-bars', roles: ['admin'],
+    label: 'Header Menu', group: 'system', icon: 'fa-bars', roles: ['admin', 'director'],
     columns: ['label', 'key', 'parentKey', 'order'],
     fields: [
       F('label', 'Label (text shown in the menu)', 'text', { required: true }),
@@ -132,7 +132,7 @@ export const RESOURCES = {
              F('sortOrder', 'Order', 'number'), F('isActive', 'Active', 'checkbox', { default: true })],
   },
   courses: {
-    label: 'Courses Offered', group: 'institutional', icon: 'fa-graduation-cap', roles: ['admin'],
+    label: 'Courses Offered', group: 'institutional', icon: 'fa-graduation-cap', roles: ['admin', 'director'],
     columns: ['name', 'category', 'intake'],
     fields: [F('name', 'Course Name', 'text', { required: true }), F('category', 'Category'),
              F('intake', 'Intake'), F('duration', 'Duration'), F('eligibility', 'Eligibility', 'textarea'),
@@ -140,7 +140,7 @@ export const RESOURCES = {
              F('sortOrder', 'Order', 'number'), F('isActive', 'Active', 'checkbox', { default: true })],
   },
   'admitted-details': {
-    label: 'Admitted Details', group: 'institutional', icon: 'fa-users-line', roles: ['admin'],
+    label: 'Admitted Details', group: 'institutional', icon: 'fa-users-line', roles: ['admin', 'director'],
     columns: ['courseName', 'academicYear', 'total'],
     fields: [F('courseName', 'Course Name', 'text', { required: true }), F('category', 'Category'),
              F('academicYear', 'Academic Year'), F('yearEstablished', 'Year Established'),
@@ -240,7 +240,7 @@ export const RESOURCES = {
              F('branch', 'Branch'), F('year', 'Year'), F('category', 'Category'), F('email', 'Email'), F('photo', 'Photo', 'image')],
   },
   menus: {
-    label: 'Menus', group: 'system', icon: 'fa-bars', roles: ['admin'],
+    label: 'Menus', group: 'system', icon: 'fa-bars', roles: ['admin', 'director'],
     columns: ['label', 'location', 'order'],
     fields: [F('label', 'Label', 'text', { required: true }), F('url', 'URL'),
              F('location', 'Location', 'select', { options: ['header', 'footer', 'quick'] }),
@@ -276,7 +276,7 @@ export const RESOURCES = {
              F('isPublished', 'Published', 'checkbox', { default: true })],
   },
   'content-blocks': {
-    label: 'Dynamic Content', group: 'system', icon: 'fa-cubes', roles: ['admin'],
+    label: 'Dynamic Content', group: 'system', icon: 'fa-cubes', roles: ['admin', 'director'],
     columns: ['key', 'type', 'page'],
     fields: [F('key', 'Key (e.g. home.hero)', 'text', { required: true }),
              F('type', 'Type', 'select', { options: ['html', 'text', 'json', 'list', 'image'] }),
@@ -293,7 +293,7 @@ export const RESOURCES = {
              F('sortOrder', 'Order', 'number'), F('isActive', 'Active', 'checkbox', { default: true })],
   },
   seo: {
-    label: 'SEO', group: 'system', icon: 'fa-magnifying-glass-chart', roles: ['admin'],
+    label: 'SEO', group: 'system', icon: 'fa-magnifying-glass-chart', roles: ['admin', 'director'],
     columns: ['path', 'title'],
     fields: [F('path', 'Path (e.g. /about/genesis)', 'text', { required: true }), F('title', 'Meta title'),
              F('description', 'Meta description', 'textarea'), F('keywords', 'Keywords'),
