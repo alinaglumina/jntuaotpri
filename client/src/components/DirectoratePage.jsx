@@ -204,20 +204,9 @@ export default function DirectoratePage({ resolveKey }) {
     <>
       {isHome && <HeroSlider slides={slides} />}
       <PageShell title={isHome ? undefined : active?.label}>
-        <div className={`grid grid-cols-1 gap-8 ${isHome ? 'md:grid-cols-[280px_1fr]' : ''}`}>
-          {isHome && (
+        <div className={`grid grid-cols-1 gap-8 ${isHome && quickLinks.length > 0 ? 'md:grid-cols-[280px_1fr]' : ''}`}>
+          {isHome && quickLinks.length > 0 && (
             <aside className="space-y-6">
-              {director && (
-                <div className="flex flex-col items-center rounded-lg border border-slate-200 bg-white p-6 text-center shadow-sm">
-                  {director.photo ? (
-                    <img src={director.photo} alt={director.name || director.role} className="mx-auto h-auto max-h-64 w-full max-w-[12rem] rounded-lg bg-white object-contain" />
-                  ) : (
-                    <Avatar name={director.name} role={director.role} />
-                  )}
-                  <p className="mt-4 font-display font-semibold text-navy">{director.name || director.role}</p>
-                  {director.name && <p className="text-sm text-slate-600">{director.role}</p>}
-                </div>
-              )}
 
               {quickLinks.length > 0 && (
                 <div className="rounded-lg border border-slate-200 bg-white p-4 shadow-sm">
